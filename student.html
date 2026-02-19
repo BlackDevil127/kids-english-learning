@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Panel</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/script.js"></script>
+</head>
+<body>
+<div class="container">
+<h2>Welcome {{user}}</h2>
+
+<div class="card">
+<h3>Lesson: Fruits</h3>
+<p>Apple, Mango, Banana</p>
+
+<h3>Quiz</h3>
+<input id="q1" placeholder="What is A for?">
+<button onclick="submitQuiz()">Submit Quiz</button>
+</div>
+
+<a href="/logout"><button>Logout</button></a>
+</div>
+</body>
+</html>
